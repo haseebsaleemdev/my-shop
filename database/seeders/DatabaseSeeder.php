@@ -37,7 +37,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $settings = [
-            'store_name' => 'LUNA SHOP',
+            'store_name' => 'Stlyex',
             'store_tagline' => 'Modern Essentials & Fashion',
             'currency_symbol' => 'Rs.',
             'currency_code' => 'PKR',
@@ -53,7 +53,7 @@ class DatabaseSeeder extends Seeder
             'free_shipping_threshold' => '5000',
             'flat_shipping_fee' => '250',
             'whatsapp_number' => '+92 300 1234567',
-            'support_email' => 'support@myshop.pk',
+            'support_email' => 'support@stlyex.pk',
         ];
 
         foreach ($settings as $key => $value) {

@@ -17,7 +17,7 @@ class ShopFlowTest extends TestCase
     {
         $this->seed(DatabaseSeeder::class);
 
-        $this->get('/')->assertOk()->assertSee('Rs.')->assertSee('LUNA SHOP');
+        $this->get('/')->assertOk()->assertSee('Rs.')->assertSee('Stlyex');
         $this->get('/shop')->assertOk()->assertSee('Satin Draped Midi Dress');
 
         $product = Product::first();
