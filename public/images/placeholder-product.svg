@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F1F5F9"/>
+  <rect x="190" y="170" width="220" height="220" rx="28" fill="#E2E8F0"/>
+  <path d="M250 320L285 275L315 310L340 280L370 320H250Z" fill="#94A3B8"/>
+  <circle cx="275" cy="245" r="18" fill="#94A3B8"/>
+  <text x="300" y="445" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#64748B">My Shop Product</text>
+</svg>
